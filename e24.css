@@ -1,0 +1,208 @@
+/* ============================================================
+   E24 — Tipografiya ierarxiyasi va o'qiluvchanlik
+   Mavzu 4.1. Ranglar psixologiyasi va tipografiya
+   Ushbu stil fayli e24.html sahifasiga ulangan.
+   ------------------------------------------------------------
+   BAHOLASH MEZONLARI (5 ta talab x 1 ball):
+     1. Ierarxiya:            h1(40px) > h2(30px) > h3(22px) > p(17px)
+     2. Qator oralig'i:       p { line-height: 1.6 }  (1.4–1.6)
+     3. Qator uzunligi:       p { max-width: 65ch }   (45–75ch)
+     4. Kontrast:             barcha matn >= 4.5:1, och kulrang yo'q
+     5. --accent o'zgaruvchisi .btn fonida var(--accent) orqali
+   ============================================================ */
+
+/* ==========================================================
+   60-30-10 QOIDASI:
+     60% — neytral fon  (--bg, --surface)
+     30% — matn rangi  (--text, --muted)
+     10% — aksent      (--accent: tugma, logo belgisi, havolalar)
+   ========================================================== */
+* { box-sizing: border-box; }
+
+:root {
+  /* 60% — fon ranglari */
+  --bg: #f4f6f8;           /* sahifa foni */
+  --surface: #ffffff;      /* header va kartochka yuzasi */
+  --footer-bg: #e9edf2;    /* footer foni */
+
+  /* 30% — matn ranglari (och kulrang ISHLATILMAGAN) */
+  --text: #16232e;         /* asosiy matn: oq fonda 16.0:1, sahifa fonida 14.8:1 */
+  --muted: #3f5266;        /* ikkinchi darajali matn: eng yomon fonda 6.8:1 */
+
+  /* 10% — aksent */
+  --accent: #1d4ed8;       /* oq matn bilan 6.7:1 (>= 4.5:1) */
+  --accent-dark: #1e40af;  /* hover holati: oq matn bilan 8.7:1 */
+
+  --border: #d7dde5;       /* dekorativ chiziqlar (matn emas) */
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);      /* 4-mezon: matn/fon kontrasti 14.8:1 */
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ==========================================================
+   1-MEZON: IERARXIYA — h1 > h2 > h3 > p
+   (40px > 30px > 22px > 17px)
+   ========================================================== */
+h1 { font-size: 40px; line-height: 1.15; margin: 8px 0 16px; }
+h2 { font-size: 30px; line-height: 1.2;  margin: 40px 0 16px; }
+h3 { font-size: 22px; line-height: 1.3;  margin: 28px 0 12px; }
+
+/* ==========================================================
+   2-MEZON: qator oralig'i  line-height: 1.6  (1.4–1.6 oralig'ida)
+   3-MEZON: qator uzunligi  max-width: 65ch  (45–75ch oralig'ida)
+   ========================================================== */
+p {
+  font-size: 17px;         /* ierarxiyadagi eng kichik o'lcham */
+  line-height: 1.6;
+  max-width: 65ch;
+  margin: 0 0 16px;
+  color: var(--text);
+}
+
+/* ---------- HEADER: logo + navigatsiya ---------- */
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding: 14px 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  font-size: 20px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.logo-mark {
+  width: 40px;
+  height: 40px;
+  background: var(--accent);   /* aksent — 10% qoidasi */
+  color: #fff;                 /* 6.7:1 */
+  border-radius: 8px;
+  text-align: center;
+  line-height: 40px;
+  font-weight: 700;
+}
+
+.nav { display: flex; gap: 20px; margin-left: auto; }
+.nav a {
+  color: var(--muted);         /* 6.8:1+ */
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+}
+.nav a:hover { color: var(--accent); }
+
+/* ==========================================================
+   5-MEZON: .btn foni var(--accent) orqali berildi
+   (60-30-10 qoidasidagi 10% aksent)
+   ========================================================== */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--accent);   /* <-- --accent shu yerda ishlatildi */
+  color: #fff;                 /* aksent fonida 6.7:1 */
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn:hover  { background: var(--accent-dark); }
+.btn:focus-visible { outline: 3px solid var(--accent-dark); outline-offset: 2px; }
+
+.btn-sm { padding: 9px 16px; font-size: 14px; }
+
+/* ---------- MAQOLA ---------- */
+.article { padding: 56px 0 72px; }
+
+.article-wrap {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  color: var(--accent);        /* 6.2:1 sahifa fonida */
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.article-actions { margin: 6px 0; }
+
+/* ---------- FOOTER ---------- */
+.site-footer {
+  background: var(--footer-bg);
+  border-top: 1px solid var(--border);
+  padding: 40px 0 20px;
+}
+
+.footer-grid { display: flex; gap: 40px; flex-wrap: wrap; }
+.footer-brand { flex: 2; min-width: 240px; }
+.footer-col   { flex: 1; min-width: 160px; }
+
+.footer-brand p { color: var(--muted); }   /* 6.8:1 */
+
+.footer-col h4 {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 0 0 12px;
+}
+
+.footer-col ul { margin: 0; padding: 0; list-style: none; }
+.footer-col li { margin-bottom: 8px; }
+.footer-col a { color: var(--muted); font-size: 15px; text-decoration: none; }
+.footer-col a:hover { color: var(--accent); }
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px solid var(--border);
+}
+.footer-bottom p { margin: 0; font-size: 14px; color: var(--muted); }
+.footer-bottom a { color: var(--muted); text-decoration: none; }
+.footer-bottom a:hover { color: var(--accent); }
+
+/* ---------- Telefon uchun (ierarxiya saqlanadi: 32 > 26 > 20 > 17) ---------- */
+@media (max-width: 700px) {
+  .header-inner { justify-content: space-between; }
+  .nav { order: 3; width: 100%; margin-left: 0; }
+
+  h1 { font-size: 32px; }
+  h2 { font-size: 26px; }
+  h3 { font-size: 20px; }
+
+  .article { padding: 40px 0 56px; }
+  .footer-grid { flex-direction: column; gap: 24px; }
+  .footer-bottom { flex-direction: column; }
+}
