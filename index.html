@@ -3,134 +3,99 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KursLogo — Onlayn kurs landing sahifasi (wireframe)</title>
-  <meta name="description" content="Kurs uchun landing sahifaning wireframe namunasi — barcha bloklar kulrang.">
+  <title>Wireframe nima? — KursLogo maqolasi (E24)</title>
+  <meta name="description" content="E24: Tipografiya ierarxiyasi va o'qiluvchanlik — maqola sahifasi uchun tipografiya va rang qoidalari.">
 
-  <link rel="stylesheet" href="style.css">
+  <!-- ==========================================================
+       E24 — Tipografiya ierarxiyasi va o'qiluvchanlik
+       Mavzu 4.1. Ranglar psixologiyasi va tipografiya
+       ----------------------------------------------------------
+       HTML va CSS alohida fayllarda:
+         e24.html — sahifa tuzilishi (shu fayl)
+         e24.css  — tipografiya va rang qoidalari
+       ========================================================== -->
+  <link rel="stylesheet" href="e24.css">
 </head>
 <body>
 
   <!-- ==================== HEADER: logo + navigatsiya ==================== -->
   <header class="site-header">
     <div class="container header-inner">
-      <a class="logo" href="#kurs-haqida" aria-label="KursLogo — bosh sahifa">
+      <a class="logo" href="index.html" aria-label="KursLogo — bosh sahifa">
         <span class="logo-mark" aria-hidden="true">K</span>
         <span>KursLogo</span>
       </a>
 
       <nav class="nav" aria-label="Asosiy navigatsiya">
-        <a href="#kurs-haqida">Kurs haqida</a>
-        <a href="#afzalliklar">Afzalliklar</a>
-        <a href="#aloqa">Aloqa</a>
+        <a href="index.html#kurs-haqida">Kurs haqida</a>
+        <a href="index.html#afzalliklar">Afzalliklar</a>
+        <a href="index.html#aloqa">Aloqa</a>
       </nav>
 
-      <a class="btn btn-primary btn-sm header-cta" href="#aloqa">Ro‘yxatdan o‘tish</a>
+      <a class="btn btn-sm header-cta" href="index.html#aloqa">Ro‘yxatdan o‘tish</a>
     </div>
   </header>
 
   <main>
 
-    <!-- ==================== HERO: <section class="cta"> ==================== -->
-    <section class="cta" id="kurs-haqida">
-      <div class="container cta-grid">
-        <div class="cta-copy">
-          <p class="eyebrow">Onlayn kurs · 8 hafta</p>
-
-          <h1>Kurs sarlavhasi shu yerda — qisqa va aniq</h1>
-
-          <p class="cta-lead">
-            Hero bo‘limining tavsifi: kurs kimlar uchun ekanini, nimani
-            o‘rganishingizni va natijada qanday ko‘nikmaga ega bo‘lishingizni
-            ikki-uch gapda tushuntiring.
-          </p>
-
-          <div class="cta-actions">
-            <a class="btn btn-primary" href="#aloqa">Kursga yozilish</a>
-            <a class="btn btn-ghost" href="#afzalliklar">Dasturni ko‘rish</a>
-          </div>
-
-          <div class="cta-stats" aria-label="Kurs ko‘rsatkichlari">
-            <div class="stat">
-              <strong>24 ta</strong>
-              <span>video dars</span>
-            </div>
-            <div class="stat">
-              <strong>8 hafta</strong>
-              <span>o‘qish davri</span>
-            </div>
-            <div class="stat">
-              <strong>120+</strong>
-              <span>bitiruvchi</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Katta rasm o'rni — kulrang blok -->
-        <div class="cta-visual">
-          <div class="ph" role="img" aria-label="Hero uchun rasm o‘rni">
-            <span>Rasm o‘rni</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== UCHTA KARTOCHKA ==================== -->
-    <section class="features" id="afzalliklar">
+    <!-- ==================== MAQOLA SAHIFASI (E24) ==================== -->
+    <article class="article">
       <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Afzalliklar</p>
-          <h2>Kurs sizga nima beradi?</h2>
-          <p>
-            Uchta asosiy kartochka — kursning eng muhim afzalliklarini
-            qisqa va tushunarli qilib yozing.
+        <div class="article-wrap">
+
+          <div class="eyebrow">UX kursi · Mavzu 4.1</div>
+
+          <h1>Wireframe nima?</h1>
+
+          <p class="lead">
+            Wireframe — sahifa tuzilishining sxemasi. U dizaynerga kontent
+            qayerda joylashishini oldindan rejalashtirishga yordam beradi va
+            jamoa bilan muhokamani osonlashtiradi.
           </p>
-        </div>
 
-        <div class="cards">
-          <!-- 1-kartochka -->
-          <article class="card">
-            <div class="ph" role="img" aria-label="Birinchi kartochka uchun rasm o‘rni">
-              <span>Rasm 1</span>
-            </div>
-            <p class="card-num">01</p>
-            <h3>Amaliy loyihalar</h3>
-            <p>
-              Har bir mavzudan so‘ng real vazifalar bajarasiz va bilimni
-              amalda mustahkamlaysiz.
-            </p>
-            <a class="card-link" href="#aloqa">Batafsil <span aria-hidden="true">→</span></a>
-          </article>
+          <div class="article-actions">
+            <button class="btn" type="button">Batafsil</button>
+          </div>
 
-          <!-- 2-kartochka -->
-          <article class="card">
-            <div class="ph" role="img" aria-label="Ikkinchi kartochka uchun rasm o‘rni">
-              <span>Rasm 2</span>
-            </div>
-            <p class="card-num">02</p>
-            <h3>Tajribali mentor</h3>
-            <p>
-              Savollaringizga tez javob beradigan mentor bilan birga o‘qib,
-              yo‘ldan adashmaysiz.
-            </p>
-            <a class="card-link" href="#aloqa">Batafsil <span aria-hidden="true">→</span></a>
-          </article>
+          <div class="article-body">
 
-          <!-- 3-kartochka -->
-          <article class="card">
-            <div class="ph" role="img" aria-label="Uchinchi kartochka uchun rasm o‘rni">
-              <span>Rasm 3</span>
-            </div>
-            <p class="card-num">03</p>
-            <h3>Sertifikat va natija</h3>
+            <h2>Nega kerak?</h2>
             <p>
-              Kursni muvaffaqiyatli tugatib, portfoliongiz uchun tayyor
-              loyiha va sertifikat olasiz.
+              Wireframe loyihaning eng qimmat xatolarini boshlanishidayoq
+              tuzatishga yordam beradi. Sahifa hali rangsiz va rasmsiz
+              bo‘lganda tuzilishni o‘zgartirish oson — tayyor dizayn va kod
+              yozilgandan keyin esa har bir kichik o‘zgarish ham ko‘p vaqt
+              talab qiladi.
             </p>
-            <a class="card-link" href="#aloqa">Batafsil <span aria-hidden="true">→</span></a>
-          </article>
+            <p>
+              Bundan tashqari, wireframe butun jamoani bitta tushunchaga
+              keltiradi: dizayner, dasturchi va mijoz sahifa qanday
+              ishlashini bir xil tushunadi va muhokama taxminlar emas, aniq
+              sxema atrofida ketadi.
+            </p>
+
+            <h3>Afzalliklari</h3>
+            <p>
+              Tezlik — oddiy to‘rtburchak va chiziqlar bilan sahifa
+              sxemasini bir necha soatda chizsa bo‘ladi, to‘liq dizayn esa
+              bir necha kun olishi mumkin.
+            </p>
+            <p>
+              Diqqat markazi — rang va shrift detallari yo‘q, shuning uchun
+              hammasi asosiy narsaga, ya’ni tuzilish, kontent ierarxiyasi va
+              foydalanuvchi yo‘liga qaratiladi.
+            </p>
+            <p>
+              Arzon tuzatishlar — loyiha boshidagi o‘zgarish qalam bilan
+              chiziqni o‘chirish darajasida sodda, yakuniy mahsulotda esa
+              katta qayta ishlashga aylanadi.
+            </p>
+
+          </div>
+
         </div>
       </div>
-    </section>
+    </article>
 
   </main>
 
@@ -139,7 +104,7 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a class="logo" href="#kurs-haqida" aria-label="KursLogo — bosh sahifa">
+          <a class="logo" href="index.html" aria-label="KursLogo — bosh sahifa">
             <span class="logo-mark" aria-hidden="true">K</span>
             <span>KursLogo</span>
           </a>
@@ -152,18 +117,18 @@
         <div class="footer-col">
           <h4>Sahifalar</h4>
           <ul>
-            <li><a href="#kurs-haqida">Kurs haqida</a></li>
-            <li><a href="#afzalliklar">Afzalliklar</a></li>
-            <li><a href="#aloqa">Ro‘yxatdan o‘tish</a></li>
+            <li><a href="index.html#kurs-haqida">Kurs haqida</a></li>
+            <li><a href="index.html#afzalliklar">Afzalliklar</a></li>
+            <li><a href="index.html#aloqa">Ro‘yxatdan o‘tish</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
           <h4>Kurs</h4>
           <ul>
-            <li><a href="#afzalliklar">Dastur</a></li>
-            <li><a href="#afzalliklar">Narxlar</a></li>
-            <li><a href="#afzalliklar">Savol-javob</a></li>
+            <li><a href="index.html#afzalliklar">Dastur</a></li>
+            <li><a href="index.html#afzalliklar">Narxlar</a></li>
+            <li><a href="index.html#afzalliklar">Savol-javob</a></li>
           </ul>
         </div>
 
@@ -172,7 +137,7 @@
           <ul>
             <li><a href="mailto:hello@kurs.uz">hello@kurs.uz</a></li>
             <li><a href="tel:+998900000000">+998 90 000 00 00</a></li>
-            <li><a href="#aloqa">Telegram</a></li>
+            <li><a href="index.html#aloqa">Telegram</a></li>
           </ul>
         </div>
       </div>
@@ -180,8 +145,8 @@
       <div class="footer-bottom">
         <p>© 2026 KursLogo. Barcha huquqlar himoyalangan.</p>
         <p>
-          <a href="#aloqa">Maxfiylik siyosati</a> ·
-          <a href="#aloqa">Foydalanish shartlari</a>
+          <a href="index.html#aloqa">Maxfiylik siyosati</a> ·
+          <a href="index.html#aloqa">Foydalanish shartlari</a>
         </p>
       </div>
     </div>
